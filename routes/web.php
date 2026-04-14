@@ -3,6 +3,7 @@
 use App\Http\Controllers\FirstController;
 use App\Http\Controllers\HomeController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\StoreController;
 
 Route::get('/', function () {
     // dd('hello world');
@@ -30,3 +31,5 @@ Route::get('/about', function(){
 Route::get('/store', function(){
     return view('store');
 })->name('store');
+
+Route::get('/store', [StoreController::class, 'show'])->name('store');
