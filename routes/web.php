@@ -33,3 +33,6 @@ Route::get('/store', function(){
 })->name('store');
 
 Route::get('/store', [StoreController::class, 'show'])->name('store');
+
+Route::get('/product/insert-form', [StoreController::class, 'product_insert_form'])->name('product_insert_form');
+Route::post('/product/insert', [StoreController::class, 'insert_product'])->name('insert_product');

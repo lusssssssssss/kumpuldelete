@@ -6,7 +6,8 @@
     <p>{{ $pc->description }}</p>
     @endforeach
     <img src="{{ asset('images/kucing.webp') }}" alt="Store Image"> --}}
-
+    <h1>Store Page</h1>
+    <a href="{{ route('product_insert_form') }}" class="btn btn-primary mb-3">Insert New Product</a>
     <div class= 'row row-cols-1 row-cols-md-3 g-4'>
         @foreach ($products as $product)
         <div class="col">

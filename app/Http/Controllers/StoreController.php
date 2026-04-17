@@ -16,4 +16,9 @@ class StoreController extends Controller
             'products' => Product::where('stock', '>', 0)->with(['product_category'])->get()
             ]);
     }
+    public function product_insert_form(){
+        return view('product.insert-form', [
+            'product_categories' => ProductCategory::all()
+        ]);
+    }
 }
